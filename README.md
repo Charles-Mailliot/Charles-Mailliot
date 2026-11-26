@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://charles-mailliot.github.io/Portfolio/assets/preview.png" alt="Bannière Charles Mailliot" width="100%" />
+  <img src="https://charles-mailliot.github.io/Portfolio/assets/preview.jpg" alt="Bannière Charles Mailliot" width="100%" />
 
   # CHARLES MAILLIOT
   **Étudiant en BUT Informatique — Développement Logiciel & Web**
